@@ -1,0 +1,68 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    background-color: black;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+}
+p{
+    color: gainsboro;
+    gap: 10px;
+}
+i{
+    color: gainsboro;
+}
+.pad{
+    padding: 5px;
+    border-radius: 5px;
+    background-color: orange;
+    color: black;
+}
+.ff{
+    width: 40px;
+    margin-left: 40px;
+}
+.spc{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 28px;
+}
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.menu a {
+  color: gainsboro;
+  text-decoration: none;
+  font-weight: 600;
+}
+.logo{
+    display: flex;
+    gap: 30px;
+}
+.img1{
+    background-image: url(4c15e2a0cacd26a6656050c634e111da.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img2{
+    width: 300px;
+    height: auto;
+}
